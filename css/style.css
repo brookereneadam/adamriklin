@@ -124,7 +124,7 @@ button.cal-day{font:inherit;padding:0;width:100%}
 /* boho details */
 .arch{position:relative;isolation:isolate}
 @media (max-width:760px){.arch{width:100%;max-width:320px;margin-inline:auto}}
-.arch::before{content:"";position:absolute;z-index:-1;inset-inline:-14%;top:0;margin-top:-14%;aspect-ratio:1;background:url(../images/sun.svg) center/contain no-repeat;opacity:.38}
+.arch::before{content:"";position:absolute;z-index:-1;inset-inline:-14%;top:0;margin-top:-14%;aspect-ratio:1;background:url(../images/sun.svg) center/contain no-repeat;opacity:.55}
 .arch::after{content:"";position:absolute;z-index:-1;inset:-12px;border:1px solid var(--lilac);opacity:.55;border-radius:212px 212px 26px 26px}
 .hero::after,.section.alt::before,.section.alt::after{content:"";position:absolute;inset-inline:0;height:48px;-webkit-mask:url(../images/wave.svg) center/100% 100% no-repeat;mask:url(../images/wave.svg) center/100% 100% no-repeat}
 .hero::after{bottom:-1px;background:var(--bg)}
