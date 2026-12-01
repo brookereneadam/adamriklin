@@ -1,0 +1,9 @@
+# Files that stay in the repo but are not published on the website
+.git
+.claude
+.assetsignore
+.nojekyll
+wrangler.jsonc
+README.md
+NEXT-STEPS.md
+google-sheets

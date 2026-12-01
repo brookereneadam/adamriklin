@@ -1,0 +1,10 @@
+// Cloudflare settings for the site. Cloudflare reads this on every deploy.
+{
+  "name": "adamriklin",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": ".",
+    // Show 404.html (with a real 404 status) for addresses that don't exist
+    "not_found_handling": "404-page"
+  }
+}
