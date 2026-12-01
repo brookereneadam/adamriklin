@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // תנועה ועומק: נטען בנפרד כדי שהאתר יעבוד גם בלעדיו
-document.head.appendChild(Object.assign(document.createElement("script"), { src: "js/motion.js" }));
+document.head.appendChild(Object.assign(document.createElement("script"), { src: new URL("motion.js", document.currentScript.src).href }));
 
 // אייקון קישוטי שקוראי מסך מדלגים עליו
 const ICONS = { "📅": "calendar", "🕖": "clock", "📍": "pin", "👥": "people" };
