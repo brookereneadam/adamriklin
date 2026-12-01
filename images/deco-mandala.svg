@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <defs>
-    <g id="s"><path d="M100 30C110 48 110 62 100 72C90 62 90 48 100 30Z" stroke="#8b76b8" stroke-width="1.2"/><circle cx="125" cy="19" r="2.2" fill="#c8963e"/></g>
+    <g id="s"><path d="M100 30C110 48 110 62 100 72C90 62 90 48 100 30Z" stroke="#6a8fb0" stroke-width="1.2"/><circle cx="125" cy="19" r="2.2" fill="#c8963e"/></g>
   </defs>
-  <circle cx="100" cy="100" r="96" stroke="#8b76b8"/>
+  <circle cx="100" cy="100" r="96" stroke="#6a8fb0"/>
   <circle cx="100" cy="100" r="74" stroke="#c8963e"/>
-  <circle cx="100" cy="100" r="26" stroke="#8b76b8" stroke-width="1.2"/>
+  <circle cx="100" cy="100" r="26" stroke="#6a8fb0" stroke-width="1.2"/>
   <circle cx="100" cy="100" r="6" fill="#c8963e"/>
   <use href="#s"/>
   <use href="#s" transform="rotate(30 100 100)"/>
